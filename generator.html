@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitFinder | Outfit Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+        <h1>FitFinder</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="generator.html">Outfit Generator</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+</header>
+
+<section class="page-content">
+    <h2>Outfit Generator</h2>
+    <p>Select a style to get an outfit suggestion.</p>
+
+    <select id="styleSelect">
+        <option value="">Choose a Style</option>
+        <option value="classy">Classy</option>
+        <option value="streetstyle">Streetstyle</option>
+        <option value="coquette">Coquette</option>
+    </select>
+
+    <button onclick="generateOutfit()">Generate Outfit</button>
+
+    <div id="result" class="result-box"></div>
+</section>
+
+<footer>
+    <p>&copy; 2026 FitFinder. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
